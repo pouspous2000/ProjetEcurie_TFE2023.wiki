@@ -3,7 +3,7 @@
 * <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Mise-en-oeuvre-de-la-méthodologie">Méthodologie</a>
 * <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Sécurité-&-RGPD">Sécurité & RGPD</a>
 * <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Stratégie-de-Validation">Stratégie de Validation</a>
-* <a href="">Conception de solution</a>
+* <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Conception-des-Solutions">Conception de solution</a>
 * <a href="">Analyse Technique</a>
 * <a href="">Position de la Solution</a>
 * <a href="">Problème et Contexte</a>
