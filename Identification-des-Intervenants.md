@@ -1,2 +1,10 @@
-coucou je suis l'identification des intervenants 
+# 1. Qui va utiliser l'application ? 
+
+Les utilisateurs de cette application sont tout les patrons d'écuries privées, les personnes qui travaillent pour eux ainsi que leurs clients qui ont un ou plusieurs chevaux dans leurs infrastructures. 
+
+# 2. Quels sont les différents rôles de l'application ? 
+
+  * Profil Administrateur
+  * Profil Employé 
+  * Profil Client 
 
