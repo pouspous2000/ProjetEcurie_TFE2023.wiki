@@ -1,6 +1,6 @@
 <h1>Analyse</h1>
 
-* <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Mise-en-oeuvre-de-la-méthodologie">Méthodologie</a>
+* <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Mise-en-oeuvre-de-la-méthodologie">Méthodologie et Mise en oeuvre</a>
 * <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Sécurité-&-RGPD">Sécurité & RGPD</a>
 * <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Stratégie-de-Validation">Stratégie de Validation</a>
 * <a href="https://github.com/pouspous2000/ProjetEcurie_TFE2023/wiki/Conception-des-Solutions">Conception de solution</a>
