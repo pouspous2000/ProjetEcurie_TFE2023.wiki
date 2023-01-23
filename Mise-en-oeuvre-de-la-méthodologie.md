@@ -1,0 +1,24 @@
+# 1. Calendrier Client 
+
+* <u>**Décembre**</u> : Création des maquettes 
+* <u>**Janvier**</u> : Présentation des analyses & explications 
+* <u>**Février**</u> : Présentation des différents profils
+* <u>**Mars**</u> : Présentation du réseau social 
+* <u>**Avril**</u> : Présentation du projet dans son ensemble
+* <u>**Mai**</u> : Amélioration du projet selon les différentes remarques
+* <u>**Juin**</u> : /
+
+# 2. Calendrier Personnel
+
+* <u>**Janvier**</u> : Analyse des Technologies 
+* <u>**Février**</u> : Formation Laravel & Développement Frontend 
+* <u>**Mars**</u> : Mise en place du Backend Laravel & Fin développement Frontend 
+* <u>**Avril**</u> : Mise en place de la Sécurité & Déploiement 
+* <u>**Mai**</u> : Temps vide pour potentiel retard & Amélioration & Préparation du rapport
+* <u>**Juin**</u> : Présentation du projet 
+
+# 3. Outils 
+
+
+📍[Lien Clockify ](https://app.clockify.me/projects?archived=ACTIVE&containsClient=true&clientStatus=ACTIVE&containsUser=true&page=1&limit=50&sortColumn=NAME&sortOrder=ASCENDING)  
+📍[Lien Trello](https://trello.com/b/GXhGYDwD/tfe2023)
