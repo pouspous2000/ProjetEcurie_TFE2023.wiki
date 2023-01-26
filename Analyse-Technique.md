@@ -37,7 +37,7 @@
 - Test unitaires (gain de temps et assure la fiabilité du code)
 - Bibliothèque orienté objet
 
-## Base de donnée 
+## Serverless 
 
 <u>**Vapor.laravel**</u> : Vapor est une plateforme de déploiement sans serveur basée sur AWS et qui offre un haut degré d’évolutivité.
 
