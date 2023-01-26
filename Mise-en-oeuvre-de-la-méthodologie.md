@@ -2,11 +2,12 @@
 
 * <u>**Décembre**</u> : Création des maquettes 
 * <u>**Janvier**</u> : Présentation des analyses & explications 
-* <u>**Février**</u> : Présentation des différents profils
-* <u>**Mars**</u> : Présentation du réseau social 
-* <u>**Avril**</u> : Présentation du projet dans son ensemble
+* <u>**Février**</u> : Présentation des différents profils (après 2 sprints de une semaine) 
+* <u>**Mars**</u> : Présentation du réseau social (après 2 sprints de une semaine) 
+* <u>**Avril**</u> : Présentation du projet dans son ensemble et remarque sur le site
 * <u>**Mai**</u> : Amélioration du projet selon les différentes remarques
 * <u>**Juin**</u> : /
+ 
 
 # 2. Calendrier Personnel
 
