@@ -54,11 +54,11 @@ Note : 1profil/employé ? Le même profil pour tous les employés?
 
 Note Evolution : 
 
-📍 QR code pour payer les cours ? 
-📍 QR code par cheval à mettre sur les portes pour avoir à porté de main toutes les informations ? 
-📍 Site en français/anglais/néerlandais ? 
-📍 Application sur GSM ? 
-📍 Envoie de notification et de mail ? 
+📍 QR code pour payer les cours ?   
+📍 QR code par cheval à mettre sur les portes pour avoir à porté de main toutes les informations ?   
+📍 Site en français/anglais/néerlandais ?   
+📍 Application sur GSM ?   
+📍 Envoie de notification et de mail ?   
 
 
  
