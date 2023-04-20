@@ -2,17 +2,20 @@
 
 ## Client 
 
-1. **Calendrier** : ❌
+1. **Calendrier** : 
+  * Fait : Compte google Analyse créer + Google mail mis -> test dans une branche secondaire
 2. **Profil Client** : 
   * Mes factures : 
     * Le volet s'ouvre mais ne se ferme pas.  
-    * Les factures s'écrase au début de la page au chargement. 
-    * Les factures n'ont pas encore de contenues. 
+    * Les factures s'écrase au début de la page au chargement. ✔️ 
+    * Les factures n'ont pas encore de contenues. ✔️
+    * Les factures fonctionnent mais 1 cheval par facture
   * Mes cours : ❌
   * Mon Planning : ❌
 3. **Chevaux** : 
   * Pension : 
-    * Les champs sont ok mais ne sont pas remplis. 
+    * Les champs sont ok mais ne sont pas remplis. ✔️ 
+    * Les checkbox sont liés aux codes 
   * Informations :
     * Papier cheval et Règlement hardcodés -> ajouter/modifier papiers 
     * Comment stocker les papiers.
