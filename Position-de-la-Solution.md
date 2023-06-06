@@ -7,6 +7,4 @@ Aujourd'hui sur le marché, quelques sites/applications se rapprochent de notre 
 
 # 2. Mon application par rapport aux autres
 
-Contrairement aux autres applications actuellement sur le marché, mon application sert plus à l'organisation d'évènements au sein d'une écuries ( activités, concours..) entre les clients et le patron. Il sert également à aider le patron à gagner du temps et à s'organiser pour lui libérer du temps pour ses élèves et ses chevaux. En plus de cela, un réseau social est ajouté à l'application afin de faciliter le partage et les échanges. 
-
- 
+Contrairement aux autres applications actuellement sur le marché, mon application sert plus à l'organisation d'évènements au sein d'une écuries ( activités, concours..) entre les clients et le patron via un calendrier partagé. Il permet aussi de générer une facture sur base des informations renseignés par les client de l'écurie. 
