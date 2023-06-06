@@ -18,6 +18,15 @@
 * <u>**Mai**</u> : Temps vide pour potentiel retard & Amélioration & Préparation du rapport
 * <u>**Juin**</u> : Présentation du projet 
 
+
+***
+
+* <u>**Mai**</u> : Redirection du projet vers un cadre plus précis et redéfinition des nouveaux objectifs avec le client ( Nouveau Cahier des charges) 
+* <u>**Juin**</u> : Mise en place des demandes prioritaires et review au client 
+* <u>**Juillet**</u> : Mise en place des demandes secondaires et review au client
+* <u>**Aout**</u> : Fin des technologies et présentations 
+
+
 # 3. Méthodologie de travail 
 
 Dans le cadre de se projet je vais travailler en utilisant le modèle scrum mais en l'adaptant à un modèle de codeur unique. 
