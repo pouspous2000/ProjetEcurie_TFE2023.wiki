@@ -21,6 +21,8 @@
 
 ***
 
+# 2. Nouveau calendrier de développement 
+
 * <u>**Mai**</u> : Redirection du projet vers un cadre plus précis et redéfinition des nouveaux objectifs avec le client ( Nouveau Cahier des charges) 
 * <u>**Juin**</u> : Mise en place des demandes prioritaires et review au client 
 * <u>**Juillet**</u> : Mise en place des demandes secondaires et review au client
