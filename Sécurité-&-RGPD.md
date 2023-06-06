@@ -52,10 +52,6 @@ TLS signifie Transport Layer Security , c’est-à-dire sécurité de la couche 
   * <u>Protéger les informations sensibles</u> : 
 Chiffrer toutes les données et utiliser un stockage sécurisé pour les informations d’identification. Examiner les rôles et les autorisations accordées aux utilisateurs, aux tiers et aux fonctions de l’application.
 
-  * <u>Utiliser des passerelles API</u> : 
-Une façon d’empêcher l’injection de données dans les applications serverless est de séparer les données des fonctions en utilisant des passerelles API. Cela réduit les attaques en fournissant plusieurs contrôles de sécurité à l’aide d’un proxy inverse.
-    * <u>Mise en place d'un reverse proxy</u> :
-Un reverse-proxy est un intermédiaire de communication réseau permettant de transmettre une requête au serveur cible en fonction du nom de domaine de cette requête.
    
 
 
